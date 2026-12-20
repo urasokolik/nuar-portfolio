@@ -352,7 +352,7 @@ function initCaseShowcase() {
     renderArchive();
   }
 
-  function renderCurrentCase(animate = false, direction = 1) {
+  function renderCurrentCase(animate = false) {
     const proj = filtered[currentIndex];
     if (!proj) return;
 
@@ -362,23 +362,22 @@ function initCaseShowcase() {
     }
 
     clearTimeout(switchTimer);
-    const swivelClass = direction >= 0 ? 'is-swivel-next' : 'is-swivel-prev';
-
     els.copyBlock.classList.add('is-switching');
     els.specCard.classList.add('is-switching');
-    els.image.classList.add('is-switching');
-    els.macbookRig.classList.remove('is-swivel-next', 'is-swivel-prev');
-    els.macbookRig.classList.add(swivelClass);
+    els.macbookRig.classList.add('is-closing');
+    els.macbookRig.style.transform = '';
 
+    // Wait for the MacBook lid to fold shut, swap content while closed, then smoothly open
     switchTimer = setTimeout(() => {
       applyCaseData(proj);
       requestAnimationFrame(() => {
-        els.copyBlock.classList.remove('is-switching');
-        els.specCard.classList.remove('is-switching');
-        els.image.classList.remove('is-switching');
-        els.macbookRig.classList.remove('is-swivel-next', 'is-swivel-prev');
+        requestAnimationFrame(() => {
+          els.macbookRig.classList.remove('is-closing');
+          els.copyBlock.classList.remove('is-switching');
+          els.specCard.classList.remove('is-switching');
+        });
       });
-    }, 220);
+    }, 350);
   }
 
   function setFilter(filterKey, animate = true) {
@@ -490,7 +489,7 @@ function initMacBook3DInteraction(showcaseApi) {
       return;
     }
 
-    if (rig.classList.contains('is-swivel-next') || rig.classList.contains('is-swivel-prev')) return;
+    if (rig.classList.contains('is-closing')) return;
 
     const tiltY = normX * 11;
     const tiltX = -normY * 7;
