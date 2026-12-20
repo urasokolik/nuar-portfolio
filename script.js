@@ -11,52 +11,103 @@ const PROJECTS = [
   {
     id: 'kohi',
     slug: '// kohi-roastery',
-    title: 'KÔHÎ — КОФЕЙНЯ & ОБЖАРКА',
-    shortName: 'KÔHÎ Coffee',
+    title: 'КОХИ — КОФЕЙНЯ И ОБЖАРКА',
+    shortName: 'КОХИ Кофе',
     categories: ['web'],
-    categoryLabel: 'BRANDING & E-COMMERCE',
-    stack: 'NEXT.JS · FRAMER MOTION · EDITORIAL UI · CART',
+    categoryLabel: 'БРЕНД И МАГАЗИН',
+    stack: 'NEXT.JS · FRAMER MOTION · КАТАЛОГ · КОРЗИНА',
     year: '2026',
-    image: 'assets/projects/kohi-roastery-concept.png',
+    image: 'assets/projects/kohi-roastery-concept.png?v=8',
     summary:
-      'Атмосферный лендинг спешелти-кофейни и микрообжарщика: журнальная типографика, карточка дегустационного профиля лота недели (SCA 89.5), меню и быстрый заказ зерна.',
+      'Атмосферный лендинг спешелти-кофейни и микрообжарщика: журнальная типографика, карточка дегустационного профиля лота недели, меню и быстрый заказ свежего зерна.',
     highlight:
       'Сочная журнальная подача с контрастной палитрой эспрессо и карамели, продуманная до конверсии в подписку.',
     primaryLink: { label: 'Заказать такой сайт ↗', url: 'https://t.me/Nuar010' },
     secondaryLink: null,
   },
   {
-    id: 'kinetic',
-    slug: '// kinetic-3d-studio',
-    title: 'KINETIC // 26 STUDIO',
-    shortName: 'KINETIC 3D',
+    id: 'sverh',
+    slug: '// sverh-3d-studio',
+    title: 'СВЕРХ // 26 — 3D-СТУДИЯ',
+    shortName: 'СВЕРХ 3D',
     categories: ['web'],
-    categoryLabel: '3D & INTERACTIVE WEB',
-    stack: 'THREE.JS · WEBGL SHADERS · REACT · MOTION',
+    categoryLabel: '3D И ИНТЕРАКТИВ',
+    stack: 'THREE.JS · WEBGL · REACT · АНИМАЦИИ 60 FPS',
     year: '2026',
-    image: 'assets/projects/kinetic-studio-concept.png',
+    image: 'assets/projects/kinetic-studio-concept.png?v=8',
     summary:
-      'Концепт-сайт креативной digital-студии с глянцевыми 3D-сферами, объёмным освещением, стеклянными карточками и живыми переходами 60 FPS.',
+      'Концепт-сайт креативной digital-студии с глянцевыми 3D-сферами, объёмным освещением, стеклянными карточками и живыми переходами 60 кадров в секунду.',
     highlight:
-      'Визуал уровня Awwwards для технологичных брендов, SaaS-запусков и промо-кампаний.',
+      'Визуал уровня Awwwards для технологичных брендов, SaaS-запусков и ярких промо-кампаний.',
     primaryLink: { label: 'Обсудить 3D-сайт ↗', url: 'https://t.me/Nuar010' },
     secondaryLink: null,
   },
   {
     id: 'monolith',
-    slug: '// monolith-architecture',
-    title: 'MONOLITH BUREAU',
-    shortName: 'MONOLITH',
+    slug: '// monolith-bureau',
+    title: 'МОНОЛИТ — АРХИТЕКТУРА',
+    shortName: 'МОНОЛИТ',
     categories: ['web'],
-    categoryLabel: 'ARCHITECTURE & LUXURY',
-    stack: 'NEXT.JS · GSAP SCROLL · EDITORIAL GRID',
+    categoryLabel: 'АРХИТЕКТУРА И ПРЕМИУМ',
+    stack: 'NEXT.JS · ПЛАВНЫЙ СКРОЛЛ · РЕДАКЦИОННАЯ СЕТКА',
     year: '2026',
-    image: 'assets/projects/monolith-arch-concept.png',
+    image: 'assets/projects/monolith-arch-concept.png?v=8',
     summary:
       'Премиальный сайт архитектурного бюро: полноэкранная подача частных резиденций, крупная типографика, паспорт объекта с метражом и плавная галерея проектов.',
     highlight:
       'Чистая архитектурная сетка, фокус на фотоконтент и высокий чек лидов из премиум-сегмента.',
     primaryLink: { label: 'Заказать концепт ↗', url: 'https://t.me/Nuar010' },
+    secondaryLink: null,
+  },
+  {
+    id: 'velour',
+    slug: '// velour-beauty',
+    title: 'ВЕЛЮР — УХОДОВАЯ КОСМЕТИКА',
+    shortName: 'ВЕЛЮР Уход',
+    categories: ['web'],
+    categoryLabel: 'ИНТЕРНЕТ-МАГАЗИН',
+    stack: 'NEXT.JS · КАТАЛОГ · КОРЗИНА · ОНЛАЙН-ОПЛАТА',
+    year: '2026',
+    image: 'assets/projects/velour-beauty-concept.png?v=8',
+    summary:
+      'Светлый журнальный интернет-магазин натуральной косметики: подбор ухода по типу кожи, карточка хита сезона, подробный состав и быстрое оформление заказа.',
+    highlight:
+      'Мягкая премиальная эстетика, акцент на продукте и удобная карточка покупки в один клик.',
+    primaryLink: { label: 'Заказать магазин ↗', url: 'https://t.me/Nuar010' },
+    secondaryLink: null,
+  },
+  {
+    id: 'vostok',
+    slug: '// vostok-electro',
+    title: 'ВОСТОК — ЭЛЕКТРОКАРЫ',
+    shortName: 'ВОСТОК Авто',
+    categories: ['web'],
+    categoryLabel: 'АВТО И ПРОМО',
+    stack: 'REACT · КОНФИГУРАТОР · ЗАПИСЬ НА ТЕСТ-ДРАЙВ',
+    year: '2026',
+    image: 'assets/projects/vostok-auto-concept.png?v=8',
+    summary:
+      'Флагманский промо-сайт шоурума электромобилей: тёмная студийная подача, ключевые характеристики в один взгляд, сравнение комплектаций и онлайн-запись на тест-драйв.',
+    highlight:
+      'Высококонтрастный авто-лендинг с мгновенной подачей цифр и формой бронирования визита.',
+    primaryLink: { label: 'Заказать промо-сайт ↗', url: 'https://t.me/Nuar010' },
+    secondaryLink: null,
+  },
+  {
+    id: 'forma',
+    slug: '// forma-wellness',
+    title: 'ФОРМА — ФИТНЕС И СПА',
+    shortName: 'ФОРМА Клуб',
+    categories: ['web'],
+    categoryLabel: 'ВЕЛНЕС И СЕРВИС',
+    stack: 'NEXT.JS · РАСПИСАНИЕ · ОНЛАЙН-АБОНЕМЕНТЫ',
+    year: '2026',
+    image: 'assets/projects/forma-fitness-concept.png?v=8',
+    summary:
+      'Сайт премиального фитнес-клуба и СПА-пространства: интерактивное расписание групповых тренировок, презентация бассейна и оформление клубной карты онлайн.',
+    highlight:
+      'Энергичная тёмная палитра с тёплым коралловым акцентом и понятным тарифом полного доступа.',
+    primaryLink: { label: 'Обсудить проект ↗', url: 'https://t.me/Nuar010' },
     secondaryLink: null,
   },
   {
@@ -280,9 +331,9 @@ document.addEventListener('DOMContentLoaded', () => {
 function initCaseShowcase() {
   let filtered = [...PROJECTS];
   let currentIndex = 0;
-  let activeLidAnim = null;
-  let activeShellAnim = null;
-  let isAnimatingLid = false;
+  let activePrevAnim = null;
+  let activeNextAnim = null;
+  let activeRigAnim = null;
 
   const els = {
     counter: document.getElementById('stage-counter'),
@@ -290,6 +341,7 @@ function initCaseShowcase() {
     summary: document.getElementById('case-summary'),
     highlight: document.getElementById('case-highlight'),
     image: document.getElementById('case-image'),
+    imagePrev: document.getElementById('case-image-prev'),
     title: document.getElementById('case-title'),
     categoryLabel: document.getElementById('case-category-label'),
     stack: document.getElementById('case-stack'),
@@ -298,8 +350,6 @@ function initCaseShowcase() {
     copyBlock: document.getElementById('case-copy-block'),
     specCard: document.getElementById('pinned-spec-card'),
     macbookRig: document.getElementById('macbook-rig'),
-    macbookLid: document.querySelector('.macbook-lid'),
-    lidShell: document.getElementById('lid-shell-overlay'),
     prevBtn: document.getElementById('btn-prev-case'),
     nextBtn: document.getElementById('btn-next-case'),
     filmstrip: document.getElementById('filmstrip-track'),
@@ -407,86 +457,74 @@ function initCaseShowcase() {
     renderArchive();
   }
 
-  function renderCurrentCase(animate = false) {
+  function renderCurrentCase(animate = false, direction = 1) {
     const proj = filtered[currentIndex];
     if (!proj) return;
 
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!animate || prefersReduced || !els.macbookLid || !els.macbookLid.animate) {
+    if (!animate || prefersReduced || !els.image.animate) {
       applyCaseData(proj);
       return;
     }
 
-    // Cancel any in-flight lid animations cleanly
-    if (activeLidAnim) activeLidAnim.cancel();
-    if (activeShellAnim) activeShellAnim.cancel();
+    // Cancel any in-flight animations cleanly
+    if (activePrevAnim) activePrevAnim.cancel();
+    if (activeNextAnim) activeNextAnim.cancel();
+    if (activeRigAnim) activeRigAnim.cancel();
 
-    isAnimatingLid = true;
-    els.macbookRig.classList.add('is-closing');
-    els.macbookRig.style.transform = '';
+    // Freeze current visible image on the back layer for seamless zero-jump slide
+    const oldSrc = els.image.currentSrc || els.image.src;
+    if (els.imagePrev && oldSrc) {
+      els.imagePrev.src = oldSrc;
+    }
+
+    // Softly animate side editorial copy & pinned card
     els.copyBlock.classList.add('is-switching');
     els.specCard.classList.add('is-switching');
 
-    // Preload next screenshot while lid glides down
-    const preloader = new Image();
-    preloader.src = proj.image;
+    // Update DOM data immediately (new image enters smoothly over old image)
+    applyCaseData(proj);
 
-    // Fluid 60fps Web Animation: smoothly fold lid down onto the keyboard deck
-    activeLidAnim = els.macbookLid.animate(
-      [
-        { transform: 'rotateX(0deg) scaleY(1) scaleX(1)' },
-        { transform: 'rotateX(48deg) scaleY(0.54) scaleX(0.995)', offset: 0.55 },
-        { transform: 'rotateX(82deg) scaleY(0.06) scaleX(0.985)' },
-      ],
-      {
-        duration: 460,
-        easing: 'cubic-bezier(0.45, 0, 0.55, 1)',
-        fill: 'forwards',
-      }
-    );
+    const enterFrom = direction >= 0 ? '100%' : '-100%';
+    const exitTo = direction >= 0 ? '-28%' : '28%';
+    const tiltDeg = direction >= 0 ? -5.5 : 5.5;
 
-    if (els.lidShell) {
-      activeShellAnim = els.lidShell.animate(
-        [{ opacity: 0 }, { opacity: 0.4, offset: 0.45 }, { opacity: 1 }],
-        { duration: 420, easing: 'ease-in-out', fill: 'forwards' }
+    // 1. Old screen slides gently away & dims
+    if (els.imagePrev) {
+      activePrevAnim = els.imagePrev.animate(
+        [
+          { transform: 'translate3d(0, 0, 0) scale(1)', opacity: 1 },
+          { transform: `translate3d(${exitTo}, 0, 0) scale(0.94)`, opacity: 0 },
+        ],
+        { duration: 560, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
       );
     }
 
-    activeLidAnim.onfinish = () => {
-      applyCaseData(proj);
+    // 2. New screen glides smoothly into place (zero jump, zero squish!)
+    activeNextAnim = els.image.animate(
+      [
+        { transform: `translate3d(${enterFrom}, 0, 0) scale(1.03)`, opacity: 0.75 },
+        { transform: 'translate3d(0, 0, 0) scale(1)', opacity: 1 },
+      ],
+      { duration: 580, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' }
+    );
 
-      // Immediately glide the lid smoothly back open with a subtle hydraulic settle
-      activeLidAnim = els.macbookLid.animate(
-        [
-          { transform: 'rotateX(82deg) scaleY(0.06) scaleX(0.985)' },
-          { transform: 'rotateX(36deg) scaleY(0.66) scaleX(0.996)', offset: 0.42 },
-          { transform: 'rotateX(-2deg) scaleY(1.008) scaleX(1)', offset: 0.82 },
-          { transform: 'rotateX(0deg) scaleY(1) scaleX(1)' },
-        ],
-        {
-          duration: 640,
-          easing: 'cubic-bezier(0.16, 1, 0.3, 1)',
-          fill: 'forwards',
-        }
-      );
+    // 3. Subtle realistic 3D momentum tilt on the whole MacBook Pro
+    activeRigAnim = els.macbookRig.animate(
+      [
+        { transform: 'rotateY(0deg) rotateX(0deg) scale(1)' },
+        { transform: `rotateY(${tiltDeg}deg) rotateX(2deg) scale(0.992)`, offset: 0.35 },
+        { transform: 'rotateY(0deg) rotateX(0deg) scale(1)' },
+      ],
+      { duration: 640, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' }
+    );
 
-      if (els.lidShell) {
-        activeShellAnim = els.lidShell.animate(
-          [{ opacity: 1 }, { opacity: 0.35, offset: 0.45 }, { opacity: 0 }],
-          { duration: 540, easing: 'ease-out', fill: 'forwards' }
-        );
-      }
-
-      els.copyBlock.classList.remove('is-switching');
-      els.specCard.classList.remove('is-switching');
-
-      activeLidAnim.onfinish = () => {
-        if (activeLidAnim) activeLidAnim.cancel();
-        if (activeShellAnim) activeShellAnim.cancel();
-        els.macbookRig.classList.remove('is-closing');
-        isAnimatingLid = false;
-      };
-    };
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        els.copyBlock.classList.remove('is-switching');
+        els.specCard.classList.remove('is-switching');
+      });
+    });
   }
 
   function setFilter(filterKey, animate = true) {
