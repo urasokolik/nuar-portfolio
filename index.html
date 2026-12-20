@@ -3,903 +3,552 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Юрий Соколов (Nuar) — Full-Stack Разработчик & Автоматизация</title>
+  <title>NUAR — Юрий Соколов · Full-Stack & Telegram Mini Apps</title>
   <meta name="description" content="Портфолио Юрия Соколова (Nuar). Telegram Mini Apps, коммерческие веб-сервисы, базы данных и системы автоматизации под ключ.">
-  <meta name="theme-color" content="#09090b">
+  <meta name="theme-color" content="#094596">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Юрий Соколов (Nuar) — Full-Stack & Telegram Mini Apps">
+  <meta property="og:title" content="NUAR — Full-Stack Разработчик & Telegram Mini Apps">
   <meta property="og:description" content="Разработка цифровых продуктов под ключ: Telegram Mini Apps, веб-порталы с CMS, архитектура БД и софт автоматизации.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://urasokolik.github.io/nuar-portfolio/">
 
-  <!-- Fonts: Inter / SF-styled metrics -->
+  <!-- Editorial & Technical Fonts (Cyrillic-native) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800;900&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="bg-subtle-glow"></div>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-bar" id="scroll-progress-bar" aria-hidden="true"></div>
 
-  <!-- Header / Navigation -->
-  <header class="header">
-    <div class="container header-inner">
-      <a href="#top" class="logo" aria-label="nuar.dev">
-        <span class="logo-symbol">N</span>
-        <span class="logo-text">nuar<span class="logo-ext">.dev</span></span>
-      </a>
-
-      <nav class="nav-menu" id="nav-menu" aria-label="Основная навигация">
-        <a href="#projects" class="nav-link">Проекты</a>
-        <a href="#services" class="nav-link">Услуги</a>
-        <a href="#stack" class="nav-link">Стек</a>
-        <a href="#workflow" class="nav-link">Процесс</a>
-        <a href="#contact" class="nav-link">Контакты</a>
-      </nav>
-
-      <div class="header-actions">
-        <div class="status-badge" title="Открыт к новым заказам и проектам">
-          <span class="status-dot"></span>
-          <span>Open to work</span>
-        </div>
-        <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
-          <span>Написать</span>
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-        </a>
-        <button class="burger-btn" id="burger-btn" aria-label="Открыть меню" aria-expanded="false">
-          <span></span><span></span>
-        </button>
-      </div>
+  <!-- Floating Studio Navigation -->
+  <header class="studio-nav" id="studio-nav">
+    <div class="nav-group nav-left">
+      <a href="#projects" class="nav-chip">проекты</a>
+      <a href="#services" class="nav-chip">услуги</a>
     </div>
+
+    <a href="#top" class="nav-brand" aria-label="Наверх — NUAR.DEV">NUAR</a>
+
+    <div class="nav-group nav-right">
+      <a href="#stack" class="nav-chip">стек</a>
+      <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer" class="nav-chip nav-chip-accent">обсудить проект</a>
+    </div>
+
+    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Меню" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
   </header>
 
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer-links">
+      <a href="#projects" class="drawer-link">Проекты (12)</a>
+      <a href="#archive" class="drawer-link">Архив кейсов</a>
+      <a href="#services" class="drawer-link">Услуги</a>
+      <a href="#stack" class="drawer-link">Стек и процесс</a>
+      <a href="#contact" class="drawer-link">Контакты</a>
+      <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer" class="drawer-cta">Написать в Telegram @Nuar010 ↗</a>
+    </nav>
+  </div>
+
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-eyebrow">
-          <span class="hero-eyebrow-accent">Portfolio</span>
-          <span>·</span>
-          <span>Full-Stack · Telegram Mini Apps · Automation</span>
+
+    <!-- ==================== 1. HERO STUDIO POSTER ==================== -->
+    <section class="hero-stage" aria-label="Главный экран">
+      <!-- Oversized Edge-to-Edge Wordmark behind subject -->
+      <div class="hero-wordmark-wrap" aria-hidden="true">
+        <div class="hero-wordmark">SOKOLOV</div>
+        <div class="hero-script">full-stack &amp; apps</div>
+      </div>
+
+      <!-- Studio Portrait Layer -->
+      <div class="hero-photo-layer">
+        <img src="assets/hero-studio.jpg" alt="Юрий Соколов — Full-Stack разработчик" class="hero-photo" fetchpriority="high">
+      </div>
+
+      <!-- Tactile Swinging Lanyard ID Card (Left Foreground) -->
+      <div class="lanyard-anchor" id="lanyard-anchor" title="Потяни или кликни, чтобы перевернуть бейдж">
+        <div class="lanyard-pendulum" id="lanyard-pendulum">
+          <!-- Strap & Metal Clasp -->
+          <div class="lanyard-strap">
+            <span class="strap-text">NUAR.DEV // FULL-STACK</span>
+          </div>
+          <div class="lanyard-clasp" aria-hidden="true">
+            <div class="clasp-ring"></div>
+            <div class="clasp-hook"></div>
+          </div>
+
+          <!-- Flippable Plastic ID Card -->
+          <div class="id-card-scene" id="id-card-scene" role="button" tabindex="0" aria-label="Карточка разработчика — нажмите, чтобы перевернуть">
+            <div class="id-card" id="id-card">
+              <!-- Front Face -->
+              <div class="id-card-face id-card-front">
+                <div class="id-slot-hole"></div>
+                <div class="id-top-bar">
+                  <div class="id-title-group">
+                    <span class="id-kicker">DEVELOPER</span>
+                    <span class="id-kicker-sub">CARD</span>
+                  </div>
+                  <span class="id-role-stamp">FULL-STACK // TMA</span>
+                </div>
+
+                <div class="id-photo-frame">
+                  <img src="assets/badge-portrait.jpg" alt="Юрий Соколов" draggable="false">
+                  <span class="id-live-dot" title="Открыт к проектам"></span>
+                </div>
+
+                <div class="id-meta-table">
+                  <div class="id-meta-row">
+                    <span class="id-meta-key">ИМЯ</span>
+                    <span class="id-meta-val">ЮРИЙ СОКОЛОВ</span>
+                  </div>
+                  <div class="id-meta-row">
+                    <span class="id-meta-key">ФОКУС</span>
+                    <span class="id-meta-val">WEB · TMA · БД</span>
+                  </div>
+                  <div class="id-meta-row">
+                    <span class="id-meta-key">ТГ</span>
+                    <span class="id-meta-val">@NUAR010</span>
+                  </div>
+                </div>
+
+                <div class="id-barcode-row" aria-hidden="true">
+                  <div class="id-barcode"></div>
+                  <span class="id-serial">ID-2026-UTC8</span>
+                </div>
+              </div>
+
+              <!-- Back Face -->
+              <div class="id-card-face id-card-back">
+                <div class="id-slot-hole"></div>
+                <div class="id-back-header">
+                  <span class="id-back-tag">ACCESS PASS</span>
+                  <span class="id-back-status">● OPEN TO WORK</span>
+                </div>
+                <div class="id-back-stats">
+                  <div class="id-stat">
+                    <strong>12+</strong>
+                    <span>проектов в проде</span>
+                  </div>
+                  <div class="id-stat">
+                    <strong>&lt; 0.4s</strong>
+                    <span>отклик интерфейсов</span>
+                  </div>
+                  <div class="id-stat">
+                    <strong>100%</strong>
+                    <span>сдача в срок</span>
+                  </div>
+                </div>
+                <p class="id-back-note">
+                  Telegram Mini Apps, сайты с автономными CMS, PostgreSQL и автоматизация под ключ.
+                </p>
+                <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer" class="id-back-btn">
+                  Написать @Nuar010 ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="lanyard-hint" aria-hidden="true">нажми / потяни бейдж</div>
+      </div>
+
+      <!-- Accessible H1 & Bottom Editorial Strip -->
+      <div class="hero-bottom-bar">
+        <div class="hero-intro-pill">
+          <h1 class="sr-only">Юрий Соколов (Nuar) — Full-Stack разработчик, Telegram Mini Apps и автоматизация</h1>
+          <span class="status-pulse"></span>
+          <span>Братск · UTC+8 · Открыт к новым проектам</span>
         </div>
 
-        <h1 class="hero-title">
-          Разработка цифровых продуктов<br>
-          <span class="hero-title-muted">с инженерной точностью</span>
-        </h1>
-
-        <p class="hero-subtitle">
-          Проектирую и создаю решения для реального бизнеса: от реактивных <strong>Telegram Mini Apps</strong> и порталов с автономными <strong>CMS</strong> до оптимизированных <strong>PostgreSQL баз данных</strong> и софта автоматизации.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-lg btn-primary">
-            <span>Смотреть работы</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
-          </a>
-          <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer" class="btn btn-lg btn-secondary">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.75-.55 2.92-1.27 4.86-2.11 5.83-2.52 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
-            <span>Обсудить задачу</span>
-          </a>
-        </div>
-
-        <div class="hero-facts-bar">
-          <div class="fact-item">
-            <span class="fact-value">12+</span>
-            <span class="fact-label">Сданных проектов</span>
-          </div>
-          <div class="fact-item">
-            <span class="fact-value">&lt; 0.4s</span>
-            <span class="fact-label">Средний отклик UI</span>
-          </div>
-          <div class="fact-item">
-            <span class="fact-value">100%</span>
-            <span class="fact-label">Сдача в срок</span>
-          </div>
-          <div class="fact-item">
-            <span class="fact-value">UTC+8</span>
-            <span class="fact-label">Братск / Удаленно</span>
-          </div>
-        </div>
+        <a href="#projects" class="hero-scroll-btn">
+          <span>Смотреть 12 кейсов</span>
+          <span class="scroll-circle" aria-hidden="true">↓</span>
+        </a>
       </div>
     </section>
 
-    <!-- Projects Section -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-eyebrow">Портфолио</div>
-          <h2 class="section-title">Избранные проекты и кейсы</h2>
-          <p class="section-subtitle">Реальные коммерческие продукты, веб-сервисы и прикладной софт</p>
-        </div>
+    <!-- ==================== 2. FULL-VIEWPORT CASE STUDY STAGE ==================== -->
+    <section class="cases-stage" id="projects" aria-label="Витрина проектов">
+      <div class="cases-container">
 
-        <!-- Apple Segmented Control Filter -->
-        <div class="segmented-control-wrap">
-          <div class="segmented-control" role="tablist" aria-label="Фильтрация проектов">
-            <button class="segment-btn active" data-filter="all" role="tab">Все проекты</button>
-            <button class="segment-btn" data-filter="tma" role="tab">Telegram & TMA</button>
-            <button class="segment-btn" data-filter="web" role="tab">Веб-сайты & CMS</button>
-            <button class="segment-btn" data-filter="automation" role="tab">Автоматизация & Софт</button>
-            <button class="segment-btn" data-filter="backend" role="tab">Бэкенд & БД</button>
+        <!-- Stage Top Bar: Filters + Counter -->
+        <div class="stage-topbar">
+          <div class="stage-filters" role="tablist" aria-label="Категории проектов">
+            <button class="filter-chip active" data-filter="all" role="tab" aria-selected="true">Все <span class="chip-count">12</span></button>
+            <button class="filter-chip" data-filter="tma" role="tab" aria-selected="false">Telegram &amp; TMA</button>
+            <button class="filter-chip" data-filter="web" role="tab" aria-selected="false">Веб &amp; CMS</button>
+            <button class="filter-chip" data-filter="automation" role="tab" aria-selected="false">Автоматизация</button>
+            <button class="filter-chip" data-filter="backend" role="tab" aria-selected="false">Бэкенд &amp; БД</button>
+          </div>
+
+          <div class="stage-counter-wrap">
+            <span class="stage-counter" id="stage-counter">01 / 12</span>
+            <span class="stage-kbd-hint" title="Переключайте кейсы стрелками на клавиатуре">← →</span>
           </div>
         </div>
 
-        <div class="projects-grid">
+        <!-- 3-Column Showcase Stage (Left Copy · Center MacBook · Right Pinned Card) -->
+        <div class="showcase-grid">
 
-          <!-- 1. AdBot Marketplace -->
-          <article class="project-card" data-category="tma backend">
-            <div class="project-media">
-              <img src="assets/projects/adbot-miniapp-platform.png" alt="AdBot Marketplace TMA" loading="lazy">
-              <span class="project-badge">Telegram Mini App</span>
-            </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tech-tag">Next.js 14</span>
-                <span class="tech-tag">NestJS</span>
-                <span class="tech-tag">PostgreSQL</span>
-                <span class="tech-tag">Prisma</span>
-                <span class="tech-tag">BullMQ</span>
-                <span class="tech-tag">ЮKassa</span>
-              </div>
-              <h3 class="project-title">AdBot Marketplace — Биржа рекламы в Telegram</h3>
-              <p class="project-desc">
-                Комплексная экосистема автоматизации покупки и размещения рекламы в каналах: реактивный Web App (TMA), финансовый процессинг со сделками Escrow и фоновые очереди.
+          <!-- Left Column: Editorial Copy + Previous Case Button -->
+          <div class="showcase-left">
+            <div class="case-copy-block" id="case-copy-block">
+              <div class="case-slug" id="case-slug">// adbot-marketplace</div>
+              <p class="case-summary" id="case-summary">
+                Комплексная экосистема автоматизации покупки и размещения рекламы в Telegram-каналах: реактивный Web App, финансовый процессинг со сделками Escrow и фоновые очереди.
               </p>
-              <div class="project-specs">
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Личный кабинет рекламодателя и владельца каналов внутри Telegram</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Безопасная сделка (Escrow) с автоматической заморозкой и выплатой</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Фоновая проверка выхода постов и интеграция эквайринга</span>
-                </div>
-              </div>
-              <div class="project-footer">
-                <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer" class="project-link">
-                  <span>Обсудить проект</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-                </a>
+              <div class="case-highlight" id="case-highlight">
+                Escrow-сделки, автопроверка выхода постов и эквайринг ЮKassa внутри Telegram.
               </div>
             </div>
-          </article>
 
-          <!-- 2. Yoorel — Персонализированная книга зимних рецептов -->
-          <article class="project-card" data-category="web automation">
-            <div class="project-media">
-              <img src="assets/projects/yoorel-winter-book.png" alt="Yoorel — Персонализированная книга зимних напитков" loading="lazy">
-              <span class="project-badge">E-Commerce & Configurator</span>
-            </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tech-tag">Apple HIG</span>
-                <span class="tech-tag">Unslop Design</span>
-                <span class="tech-tag">5-Step Configurator</span>
-                <span class="tech-tag">Yandex.Disk API</span>
-                <span class="tech-tag">Tilda ST100</span>
-                <span class="tech-tag">GPU Accelerate</span>
-              </div>
-              <h3 class="project-title">Yoorel — Персонализированная книга зимних напитков</h3>
-              <p class="project-desc">
-                Премиальный интерактивный промо-сайт и 5-шаговый конфигуратор подарка: живая 3D-примерка имени на обложке, опросник вкусов для создания уникального 25-го рецепта, автогенератор поздравлений и облачная загрузка фото на Яндекс.Диск.
-              </p>
-              <div class="project-specs">
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Дизайн Apple HIG: карусель разворотов с тенью переплёта и живая обложка</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>5-этапный конфигуратор с Apple сегментами и мгновенным выбором тарифа (0.2 ms)</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Прямая выгрузка фото на Яндекс.Диск и бесшовная передача данных в корзину Тильды</span>
-                </div>
-              </div>
-              <div class="project-footer">
-                <a href="https://yoorel.tilda.ws/" target="_blank" rel="noopener noreferrer" class="project-link">
-                  <span>Открыть сайт</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-                </a>
-                <a href="https://github.com/urasokolik/yoorel" target="_blank" rel="noopener noreferrer" class="project-link project-link-secondary">
-                  <span>GitHub →</span>
-                </a>
-              </div>
-            </div>
-          </article>
+            <button class="case-nav-btn case-prev" id="btn-prev-case" type="button" aria-label="Предыдущий кейс">
+              <span class="nav-circle">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+              </span>
+              <span class="nav-label">ПРЕДЫДУЩИЙ<br>КЕЙС</span>
+            </button>
+          </div>
 
-          <!-- 3. Академия китайского языка «Конфуций» & Версия по ГОСТ Р 52872-2019 -->
-          <article class="project-card" data-category="web">
-            <div class="project-media">
-              <img src="assets/projects/confucius-academy-accessibility.png" alt="Портал Академии Конфуций и версия для слабовидящих" loading="lazy">
-              <span class="project-badge">EdTech & Accessibility</span>
+          <!-- Centerpiece: Realistic MacBook Pro Hardware Frame -->
+          <div class="showcase-center">
+            <div class="macbook-rig" id="macbook-rig">
+              <div class="macbook-lid">
+                <div class="macbook-bezel">
+                  <div class="macbook-notch" aria-hidden="true">
+                    <span class="macbook-camera"></span>
+                  </div>
+                  <div class="macbook-screen" id="macbook-screen" role="button" tabindex="0" aria-label="Открыть скриншот кейса во весь экран">
+                    <img src="assets/projects/adbot-miniapp-platform.png?v=2" alt="AdBot Marketplace" id="case-image" class="case-screen-img">
+                    <div class="screen-glare" aria-hidden="true"></div>
+                    <div class="screen-zoom-pill">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                      <span>Увеличить экран</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="macbook-base" aria-hidden="true">
+                <div class="macbook-lip"></div>
+              </div>
+              <div class="macbook-shadow" aria-hidden="true"></div>
             </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tech-tag">Tilda</span>
-                <span class="tech-tag">JavaScript (ES6+)</span>
-                <span class="tech-tag">ГОСТ Р 52872-2019</span>
-                <span class="tech-tag">Zero Block Fix</span>
-                <span class="tech-tag">Web Speech API</span>
-                <span class="tech-tag">WCAG 2.1</span>
-              </div>
-              <h3 class="project-title">Академия «Конфуций» — Образовательный портал и версия для слабовидящих по ГОСТ</h3>
-              <p class="project-desc">
-                Масштабный портал школы китайского языка (34 страницы) с обучающими курсами, программами HSK/ЕГЭ и автономным модулем версии для слабовидящих по ГОСТ Р 52872-2019 и Приказу Рособрнадзора № 831.
-              </p>
-              <div class="project-specs">
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>5 утвержденных ГОСТ цветовых контрастных схем, настройка шрифтов и медиа</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Бесшовная адаптация Zero Block (T396) через zoom без наложения и сдвига слоев</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Интегрированный синтезатор речи (Web Speech API) и сохранение настроек в LocalStorage</span>
-                </div>
-              </div>
-              <div class="project-footer">
-                <a href="https://academyconfucius.ru" target="_blank" rel="noopener noreferrer" class="project-link">
-                  <span>Открыть сайт</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-                </a>
-                <a href="https://github.com/urasokolik/tilda-accessibility-gost" target="_blank" rel="noopener noreferrer" class="project-link project-link-secondary">
-                  <span>GitHub →</span>
-                </a>
-              </div>
+            <div class="macbook-interact-hint" aria-hidden="true">
+              <span>↔ потяни ноутбук, чтобы крутить и листать кейсы</span>
             </div>
-          </article>
+          </div>
 
-          <!-- 3. АНО «ГЛАС ДОБРА» -->
-          <article class="project-card" data-category="web">
-            <div class="project-media">
-              <img src="assets/projects/glas-dobra-landing.png" alt="Портал АНО ГЛАС ДОБРА" loading="lazy">
-              <span class="project-badge">Commercial Portal & CMS</span>
-            </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tech-tag">HTML5 / CSS3</span>
-                <span class="tech-tag">JavaScript (ES6+)</span>
-                <span class="tech-tag">Zero-Framework</span>
-                <span class="tech-tag">Custom CMS</span>
-                <span class="tech-tag">7-ФЗ & 152-ФЗ РФ</span>
-                <span class="tech-tag">Netlify CI/CD</span>
-              </div>
-              <h3 class="project-title">АНО «ГЛАС ДОБРА» — Официальный портал с автономной CMS</h3>
-              <p class="project-desc">
-                Масштабный портал автономной некоммерческой организации поддержки социальных проектов. Разработана встроенная автономная CMS для редактирования контента, модерации отзывов и приема заявок волонтеров.
-              </p>
-              <div class="project-specs">
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Соответствие стандартам законодательства РФ (Минюст, 152-ФЗ)</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Встроенная панель администратора: живой редактор, модерация, инбокс</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Стек без тяжелых зависимостей: отклик &lt; 0.4s, 100% мобильная верстка</span>
-                </div>
-              </div>
-              <div class="project-footer">
-                <a href="https://glas-dobra-ano.netlify.app" target="_blank" rel="noopener noreferrer" class="project-link">
-                  <span>Открыть сайт</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-                </a>
-                <a href="https://glas-dobra-ano.netlify.app/admin" target="_blank" rel="noopener noreferrer" class="project-link project-link-secondary">
-                  <span>CMS-панель →</span>
-                </a>
-              </div>
-            </div>
-          </article>
+          <!-- Right Column: Pinned White Spec Card + Next Case Button -->
+          <div class="showcase-right">
+            <article class="pinned-spec-card" id="pinned-spec-card">
+              <!-- 4 Signature Cobalt Rivets / Pins -->
+              <span class="card-pin pin-tl" aria-hidden="true"></span>
+              <span class="card-pin pin-tr" aria-hidden="true"></span>
+              <span class="card-pin pin-bl" aria-hidden="true"></span>
+              <span class="card-pin pin-br" aria-hidden="true"></span>
 
-          <!-- 4. FileBrowser Cloud Suite -->
-          <article class="project-card" data-category="backend automation">
-            <div class="project-media">
-              <img src="assets/projects/enterprise-filebrowser-cloud.png" alt="FileBrowser Cloud Storage" loading="lazy">
-              <span class="project-badge">Cloud & Enterprise</span>
-            </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tech-tag">Golang</span>
-                <span class="tech-tag">Vue 3 / Vite</span>
-                <span class="tech-tag">PDF.js</span>
-                <span class="tech-tag">LibreOffice CLI</span>
-                <span class="tech-tag">Linux / Nginx</span>
+              <div class="spec-card-head">
+                <h2 class="spec-card-title" id="case-title">ADBOT MARKETPLACE</h2>
+                <!-- Hand-drawn coral squiggly underline -->
+                <svg class="squiggle-svg" viewBox="0 0 180 12" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M2 7C9 2 16 11 23 6C30 1 37 11 44 6C51 1 58 11 65 6C72 1 79 11 86 6C93 1 100 11 107 6C114 1 121 11 128 6C135 1 142 11 149 6C156 1 163 11 170 6C174 3 177 5 178 6" stroke="#E8453C" stroke-width="2.4" stroke-linecap="round"/>
+                </svg>
               </div>
-              <h3 class="project-title">FileBrowser Cloud Suite — Корпоративное файловое хранилище</h3>
-              <p class="project-desc">
-                Кастомизация и развертывание защищенного enterprise-хранилища: фоновая headless-конвертация чертежей и офисных документов в PDF, встроенный просмотрщик, аннотации и защищенный шаринг.
-              </p>
-              <div class="project-specs">
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Конвертация DOCX/XLSX в PDF на лету через headless LibreOffice</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Встроенный просмотрщик документов и PDF Overlay Editor</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Отказоустойчивое развертывание на Linux с Nginx reverse proxy</span>
-                </div>
-              </div>
-              <div class="project-footer">
-                <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer" class="project-link">
-                  <span>Обсудить решение</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
 
-          <!-- 5. AutoCAD.PRO -->
-          <article class="project-card" data-category="web">
-            <div class="project-media">
-              <img src="assets/projects/autocad-pro-landing.png" alt="AutoCAD Landing Page" loading="lazy">
-              <span class="project-badge">Commercial Web</span>
-            </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tech-tag">HTML5 / CSS3</span>
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">Isometric Design</span>
-                <span class="tech-tag">Conversion UX</span>
-              </div>
-              <h3 class="project-title">AutoCAD.PRO — Очный инженерный курс в Краснодаре</h3>
-              <p class="project-desc">
-                Промо-сайт в строгой эстетике САПР-систем для набора студентов-инженеров: четкая компоновка блоков, визуализация строительных чертежей и плавная адаптивная верстка.
-              </p>
-              <div class="project-specs">
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Инженерный Dark UI с акцентной типографикой</span>
+              <dl class="spec-rows">
+                <div class="spec-row">
+                  <dt>ТИП</dt>
+                  <dd id="case-category-label">TELEGRAM MINI APP</dd>
                 </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Воронка лидогенерации на пробные занятия</span>
+                <div class="spec-row">
+                  <dt>СТЕК</dt>
+                  <dd id="case-stack">NEXT.JS 14 · NESTJS · POSTGRESQL · BULLMQ</dd>
                 </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Мгновенная скорость рендеринга без внешних фреймворков</span>
+                <div class="spec-row">
+                  <dt>ГОД</dt>
+                  <dd id="case-year">2026</dd>
                 </div>
-              </div>
-              <div class="project-footer">
-                <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer" class="project-link">
-                  <span>Заказать лендинг</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
+              </dl>
 
-          <!-- 6. Background Clicker -->
-          <article class="project-card" data-category="automation">
-            <div class="project-media">
-              <img src="assets/projects/bg-clicker-desktop.png" alt="Background Clicker Desktop App" loading="lazy">
-              <span class="project-badge">Desktop Tool</span>
-            </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tech-tag">Python 3.12</span>
-                <span class="tech-tag">Win32 API</span>
-                <span class="tech-tag">Tkinter GUI</span>
-                <span class="tech-tag">PyInstaller</span>
-              </div>
-              <h3 class="project-title">Background Clicker — Win32 Desktop Automation Tool</h3>
-              <p class="project-desc">
-                Десктопная программа с графическим интерфейсом для циклической автоматизации кликов на втором мониторе через низкоуровневые Win32 сообщения без перемещения курсора мыши и без потери фокуса активным окном.
-              </p>
-              <div class="project-specs">
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Эмуляция PostMessage без захвата курсора мыши</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>4 независимых сценария и таймер захвата координат</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Глобальные хоткеи и автономный портативный .exe</span>
-                </div>
-              </div>
-              <div class="project-footer">
-                <a href="https://github.com/urasokolik" target="_blank" rel="noopener noreferrer" class="project-link">
-                  <span>GitHub профиль</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              <div class="spec-actions" id="case-actions">
+                <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer" class="spec-btn spec-btn-primary">
+                  Обсудить проект ↗
                 </a>
               </div>
-            </div>
-          </article>
+            </article>
 
-          <!-- 7. MusicStore Database -->
-          <article class="project-card" data-category="backend">
-            <div class="project-media">
-              <img src="assets/projects/music-shop-database.png" alt="MusicStore PostgreSQL Database" loading="lazy">
-              <span class="project-badge">Database Design</span>
-            </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tech-tag">PostgreSQL</span>
-                <span class="tech-tag">PL/pgSQL</span>
-                <span class="tech-tag">3NF Design</span>
-                <span class="tech-tag">Triggers & Backup</span>
-              </div>
-              <h3 class="project-title">MusicStore Enterprise DB — Реляционная база данных</h3>
-              <p class="project-desc">
-                Проектирование и реализация промышленной СУБД для интернет-магазина: 14 таблиц в 3-й нормальной форме, хранимые процедуры, автоматические триггеры складского учета, аудит и сценарии резервного копирования.
-              </p>
-              <div class="project-specs">
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Нормализованная архитектура 3NF с ограничениями целостности</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Бизнес-логика на уровне БД (PL/pgSQL функции и триггеры)</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Автоматизированные бэкапы pg_dump и отказоустойчивость</span>
-                </div>
-              </div>
-              <div class="project-footer">
-                <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer" class="project-link">
-                  <span>Заказать архитектуру БД</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 8. Centralny -->
-          <article class="project-card" data-category="web">
-            <div class="project-media">
-              <img src="assets/projects/centralny-bar-shop.png" alt="Магазин-бар Центральный" loading="lazy">
-              <span class="project-badge">E-Commerce Web</span>
-            </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tech-tag">HTML5 / CSS3</span>
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">Product Catalog</span>
-                <span class="tech-tag">Admin Preview</span>
-              </div>
-              <h3 class="project-title">Магазин-бар «Центральный» в Щёлково</h3>
-              <p class="project-desc">
-                Сайт магазина-бара крафтовых напитков и кухни с интерактивным каталогом товаров, панелью управления для персонала, контактами и гео-маршрутом.
-              </p>
-              <div class="project-specs">
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Интерактивный фильтруемый каталог меню и напитков</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Панель управления позициями и гибкая структура</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Полная мобильная оптимизация под экраны смартфонов</span>
-                </div>
-              </div>
-              <div class="project-footer">
-                <a href="https://github.com/urasokolik/centralny-beer-shop" target="_blank" rel="noopener noreferrer" class="project-link">
-                  <span>Репозиторий проекта</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 9. Epoha Veshchey -->
-          <article class="project-card" data-category="web">
-            <div class="project-media">
-              <img src="assets/projects/epoha-veshchey-vintage.png" alt="Эпоха вещей СССР" loading="lazy">
-              <span class="project-badge">JAMstack Catalog</span>
-            </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tech-tag">HTML5 / CSS3</span>
-                <span class="tech-tag">Netlify CMS</span>
-                <span class="tech-tag">Vintage Style</span>
-                <span class="tech-tag">SEO Ready</span>
-              </div>
-              <h3 class="project-title">«Эпоха вещей СССР» — Семейный магазин винтажа</h3>
-              <p class="project-desc">
-                Тематический интернет-магазин советского антиквариата с админкой Netlify CMS, позволяющей клиенту самостоятельно добавлять новые лоты, менять цены и публиковать заметки.
-              </p>
-              <div class="project-specs">
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Аутентичный авторский стиль без тяжелых графических библиотек</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Админ-панель Netlify CMS с нулевыми серверными расходами</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Фильтрация предметов по категориям (фарфор, стекло, знаки)</span>
-                </div>
-              </div>
-              <div class="project-footer">
-                <a href="https://github.com/urasokolik/epoha-veshchey-site" target="_blank" rel="noopener noreferrer" class="project-link">
-                  <span>Репозиторий проекта</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 10. Lexify -->
-          <article class="project-card" data-category="web">
-            <div class="project-media">
-              <img src="assets/projects/lexify-english-school.png" alt="Lexify English School" loading="lazy">
-              <span class="project-badge">Education Landing</span>
-            </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tech-tag">HTML5 / CSS3</span>
-                <span class="tech-tag">Responsive UI</span>
-                <span class="tech-tag">GitHub Pages</span>
-              </div>
-              <h3 class="project-title">Lexify — Онлайн-школа английского языка</h3>
-              <p class="project-desc">
-                Адаптивный промо-лендинг для школы английского языка: лаконичная структура блоков, карточки уровней подготовки, презентация преподавателей и форма записи на курс.
-              </p>
-              <div class="project-specs">
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Чистая типографика и мягкая цветовая схема</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Адаптивная верстка под все типы дисплеев</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Статический хостинг с мгновенным временем отклика</span>
-                </div>
-              </div>
-              <div class="project-footer">
-                <a href="https://urasokolik.github.io/lexify-landing-page/" target="_blank" rel="noopener noreferrer" class="project-link">
-                  <span>Открыть сайт</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 11. brew. — Спешелти кофейня -->
-          <article class="project-card" data-category="web">
-            <div class="project-media">
-              <img src="assets/projects/brew-coffee-landing.png" alt="brew. — лендинг спешелти-кофейни с 3D-чашкой" loading="lazy">
-              <span class="project-badge">3D & Scrollytelling</span>
-            </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tech-tag">React 19</span>
-                <span class="tech-tag">TypeScript</span>
-                <span class="tech-tag">Three.js</span>
-                <span class="tech-tag">Tailwind CSS 4</span>
-                <span class="tech-tag">Framer Motion</span>
-                <span class="tech-tag">Vite</span>
-              </div>
-              <h3 class="project-title">brew. — Лендинг спешелти-кофейни с 3D-чашкой</h3>
-              <p class="project-desc">
-                Премиальный лендинг кофейни с 3D-сценой: чашка отрисовывается в Three.js, а при прокрутке из неё вылетают вкусовые ноты и раскрывается латте-арт. Меню с корзиной, бронирование столика и адаптив под мобильные экраны.
-              </p>
-              <div class="project-specs">
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Интерактивная 3D-чашка на Three.js в связке со scrollytelling-раскадровкой</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Меню с корзиной, промо-блок и модальное бронирование столика</span>
-                </div>
-                <div class="spec-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Анимации на Framer Motion, адаптивная сетка и деплой на GitHub Pages</span>
-                </div>
-              </div>
-              <div class="project-footer">
-                <a href="https://urasokolik.github.io/brew-coffee/" target="_blank" rel="noopener noreferrer" class="project-link">
-                  <span>Открыть сайт</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-                </a>
-                <a href="https://github.com/urasokolik/brew-coffee" target="_blank" rel="noopener noreferrer" class="project-link project-link-secondary">
-                  <span>GitHub →</span>
-                </a>
-              </div>
-            </div>
-          </article>
+            <button class="case-nav-btn case-next" id="btn-next-case" type="button" aria-label="Следующий кейс">
+              <span class="nav-circle">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+              <span class="nav-label">СЛЕДУЮЩИЙ<br>КЕЙС</span>
+            </button>
+          </div>
 
         </div>
+
+        <!-- Interactive Filmstrip Dock for Quick Jumping Across Filtered Cases -->
+        <div class="filmstrip-wrap" aria-label="Быстрый выбор проекта">
+          <div class="filmstrip-track" id="filmstrip-track">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+
       </div>
     </section>
 
-    <!-- Services Section -->
-    <section class="section" id="services">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-eyebrow">Компетенции</div>
-          <h2 class="section-title">Чем я могу помочь вашему бизнесу</h2>
-          <p class="section-subtitle">Полный цикл: от проектирования архитектуры до запуска на сервере</p>
-        </div>
-
-        <div class="services-grid">
-          <div class="service-card">
-            <div class="service-icon-box">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="2" width="14" height="20" rx="3"/><line x1="12" y1="18" x2="12" y2="18.01"/></svg>
-            </div>
-            <h3 class="service-title">Telegram Mini Apps & Боты</h3>
-            <p class="service-desc">
-              Разработка полноценных веб-приложений внутри Telegram на React/Next.js: интернет-магазины, каталоги, сервисы бронирования, балансовые кабинеты и прием платежей.
-            </p>
-            <ul class="service-list">
-              <li>Интеграция ЮKassa, СБП и крипто-эквайринга</li>
-              <li>Синхронизация с CRM, 1C и внешними базами данных</li>
-              <li>Асинхронные боты на Python (aiogram 3.x) и Node.js</li>
-            </ul>
+    <!-- ==================== 3. EDITORIAL ARCHIVE INDEX ==================== -->
+    <section class="editorial-section archive-section" id="archive">
+      <div class="section-container">
+        <div class="editorial-header">
+          <div>
+            <span class="editorial-index-tag">// INDEX 01—12</span>
+            <h2 class="editorial-title">Архив всех проектов</h2>
           </div>
-
-          <div class="service-card">
-            <div class="service-icon-box">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-            </div>
-            <h3 class="service-title">Коммерческие сайты & CMS</h3>
-            <p class="service-desc">
-              Создание быстрых продающих лендингов, корпоративных порталов и каталогов. Чистая верстка, отклик менее 0.4 сек, адаптивность под iOS/Android и базовое SEO.
-            </p>
-            <ul class="service-list">
-              <li>Продуманный UX без перегруженных визуальных эффектов</li>
-              <li>Встраиваемые автономные CMS-панели управления</li>
-              <li>Подключение веб-аналитики и уведомлений в Telegram</li>
-            </ul>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon-box">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
-            </div>
-            <h3 class="service-title">Автоматизация & Парсинг</h3>
-            <p class="service-desc">
-              Избавление от рутинных задач: фоновый сбор данных, мониторинг цен конкурентов, автоматизация рабочих мест и синхронизация отчетов.
-            </p>
-            <ul class="service-list">
-              <li>Парсинг закрытых каталогов и API (Playwright, Python)</li>
-              <li>Десктопные утилиты Win32 / Linux для пакетной обработки</li>
-              <li>Автоматические Telegram-оповещения об инцидентах</li>
-            </ul>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon-box">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
-            </div>
-            <h3 class="service-title">Бэкенд, Базы данных & DevOps</h3>
-            <p class="service-desc">
-              Проектирование надежного фундамента: архитектура PostgreSQL в 3НФ, разработка REST API, настройка очередей задач и развертывание на Linux-серверах.
-            </p>
-            <ul class="service-list">
-              <li>Оптимизация SQL-запросов, триггеры и хранимые процедуры</li>
-              <li>Контейнеризация Docker, Nginx reverse proxy, SSL</li>
-              <li>Автоматизация резервного копирования и мониторинг аптайма</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Stack Section -->
-    <section class="section" id="stack">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-eyebrow">Технологический стек</div>
-          <h2 class="section-title">Инструменты разработки</h2>
-          <p class="section-subtitle">Проверенный стек технологий для стабильной работы под нагрузкой</p>
-        </div>
-
-        <div class="stack-grid">
-          <div class="stack-group">
-            <div class="stack-group-title">
-              <span>Frontend & UI</span>
-              <span class="tech-tag">Web</span>
-            </div>
-            <div class="stack-items">
-              <span class="stack-pill">Next.js 14</span>
-              <span class="stack-pill">React 18</span>
-              <span class="stack-pill">TypeScript</span>
-              <span class="stack-pill">Vue 3</span>
-              <span class="stack-pill">Tailwind CSS</span>
-              <span class="stack-pill">HTML5 / Modern CSS</span>
-              <span class="stack-pill">Vite</span>
-            </div>
-          </div>
-
-          <div class="stack-group">
-            <div class="stack-group-title">
-              <span>Backend & APIs</span>
-              <span class="tech-tag">Server</span>
-            </div>
-            <div class="stack-items">
-              <span class="stack-pill">Python 3.12</span>
-              <span class="stack-pill">FastAPI</span>
-              <span class="stack-pill">Node.js</span>
-              <span class="stack-pill">NestJS</span>
-              <span class="stack-pill">Golang</span>
-              <span class="stack-pill">REST & Webhooks</span>
-            </div>
-          </div>
-
-          <div class="stack-group">
-            <div class="stack-group-title">
-              <span>Telegram Экосистема</span>
-              <span class="tech-tag">Telegram</span>
-            </div>
-            <div class="stack-items">
-              <span class="stack-pill">Telegram Mini Apps (TMA)</span>
-              <span class="stack-pill">aiogram 3.x</span>
-              <span class="stack-pill">Telegram Bot API</span>
-              <span class="stack-pill">Telegraf</span>
-            </div>
-          </div>
-
-          <div class="stack-group">
-            <div class="stack-group-title">
-              <span>Базы данных & Очереди</span>
-              <span class="tech-tag">Storage</span>
-            </div>
-            <div class="stack-items">
-              <span class="stack-pill">PostgreSQL</span>
-              <span class="stack-pill">Prisma ORM</span>
-              <span class="stack-pill">Redis</span>
-              <span class="stack-pill">BullMQ</span>
-              <span class="stack-pill">SQLite</span>
-              <span class="stack-pill">PL/pgSQL</span>
-            </div>
-          </div>
-
-          <div class="stack-group">
-            <div class="stack-group-title">
-              <span>DevOps & Инфраструктура</span>
-              <span class="tech-tag">Ops</span>
-            </div>
-            <div class="stack-items">
-              <span class="stack-pill">Docker</span>
-              <span class="stack-pill">Linux (Ubuntu/Arch)</span>
-              <span class="stack-pill">Nginx / SSL</span>
-              <span class="stack-pill">Git / GitHub Actions</span>
-              <span class="stack-pill">Netlify CI/CD</span>
-            </div>
-          </div>
-
-          <div class="stack-group">
-            <div class="stack-group-title">
-              <span>Автоматизация & Платежи</span>
-              <span class="tech-tag">Tools</span>
-            </div>
-            <div class="stack-items">
-              <span class="stack-pill">Win32 API</span>
-              <span class="stack-pill">Playwright</span>
-              <span class="stack-pill">ЮKassa API</span>
-              <span class="stack-pill">Asyncio</span>
-              <span class="stack-pill">Tkinter GUI</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Workflow Section -->
-    <section class="section" id="workflow">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-eyebrow">Процесс</div>
-          <h2 class="section-title">Как строится работа</h2>
-          <p class="section-subtitle">Прозрачные этапы с регулярной демонстрацией промежуточных результатов</p>
-        </div>
-
-        <div class="steps-grid">
-          <div class="step-card">
-            <div class="step-number">01</div>
-            <h3 class="step-title">Анализ & ТЗ</h3>
-            <p class="step-desc">
-              Обсуждаем бизнес-задачу, сроки и бюджет. Формирую конкретное ТЗ без лишнего оверинжиниринга.
-            </p>
-          </div>
-
-          <div class="step-card">
-            <div class="step-number">02</div>
-            <h3 class="step-title">Прототип & MVP</h3>
-            <p class="step-desc">
-              Собираю кликабельный каркас или MVP, чтобы вы сразу увидели логику продукта в действии.
-            </p>
-          </div>
-
-          <div class="step-card">
-            <div class="step-number">03</div>
-            <h3 class="step-title">Разработка & Тесты</h3>
-            <p class="step-desc">
-              Пишу надежный типизированный код, проектирую БД, подключаю платежи и тестирую на мобильных устройствах.
-            </p>
-          </div>
-
-          <div class="step-card">
-            <div class="step-number">04</div>
-            <h3 class="step-title">Релиз & Поддержка</h3>
-            <p class="step-desc">
-              Развертываю на боевом сервере, подключаю домен и SSL, передаю исходники и видеоинструкцию.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="contact-card">
-          <div class="contact-eyebrow">Связь</div>
-          <h2 class="contact-title">Есть проект или задача?<br>Давайте обсудим детали</h2>
-          <p class="contact-subtitle">
-            Напишите мне в Telegram — оперативно отвечу, предложу подходящую архитектуру и рассчитаю прозрачную смету и сроки.
+          <p class="editorial-lead">
+            Кликните по любой строке, чтобы загрузить проект в витрину MacBook выше и рассмотреть детали.
           </p>
+        </div>
 
-          <div class="contact-actions">
-            <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer" class="btn btn-lg btn-primary">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.75-.55 2.92-1.27 4.86-2.11 5.83-2.52 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
-              <span>Написать в Telegram @Nuar010</span>
-            </a>
-            <a href="https://github.com/urasokolik" target="_blank" rel="noopener noreferrer" class="btn btn-lg btn-secondary">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              <span>GitHub репозитории</span>
-            </a>
+        <div class="archive-table" id="archive-table" role="list">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SERVICES (PINNED ARCHITECTURAL SHEETS) ==================== -->
+    <section class="editorial-section services-section" id="services">
+      <div class="section-container">
+        <div class="editorial-header">
+          <div>
+            <span class="editorial-index-tag">// КОМПЕТЕНЦИИ</span>
+            <h2 class="editorial-title">Что я разрабатываю</h2>
           </div>
+          <p class="editorial-lead">
+            Полный цикл: от архитектуры базы данных и UX-прототипа до продакшен-деплоя на Linux-сервере.
+          </p>
+        </div>
 
-          <div class="contact-meta">
-            <span>Локация: Братск, Иркутская область (UTC+8)</span>
-            <span>·</span>
-            <span>Telegram: <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer">@Nuar010</a></span>
-            <span>·</span>
-            <span>GitHub: <a href="https://github.com/urasokolik" target="_blank" rel="noopener noreferrer">urasokolik</a></span>
+        <div class="pinned-grid">
+          <article class="pinned-sheet">
+            <span class="card-pin pin-tl" aria-hidden="true"></span>
+            <span class="card-pin pin-tr" aria-hidden="true"></span>
+            <div class="sheet-top">
+              <span class="sheet-num">01</span>
+              <span class="sheet-tag">TELEGRAM ECOSYSTEM</span>
+            </div>
+            <h3 class="sheet-title">Telegram Mini Apps &amp; Боты</h3>
+            <p class="sheet-desc">
+              Полноценные веб-приложения внутри Telegram на React/Next.js: магазины, каталоги, сервисы бронирования, личные кабинеты и приём платежей.
+            </p>
+            <ul class="sheet-points">
+              <li>Интеграция ЮKassa, СБП и Escrow-сделок</li>
+              <li>Синхронизация с CRM, 1C и внешними БД</li>
+              <li>Асинхронные боты на aiogram 3.x и Node.js</li>
+            </ul>
+          </article>
+
+          <article class="pinned-sheet">
+            <span class="card-pin pin-tl" aria-hidden="true"></span>
+            <span class="card-pin pin-tr" aria-hidden="true"></span>
+            <div class="sheet-top">
+              <span class="sheet-num">02</span>
+              <span class="sheet-tag">WEB &amp; CMS</span>
+            </div>
+            <h3 class="sheet-title">Коммерческие сайты &amp; CMS</h3>
+            <p class="sheet-desc">
+              Быстрые промо-сайты, корпоративные порталы, 3D-лендинги и каталоги с откликом менее 0.4 сек, адаптацией под iOS/Android и ГОСТ-доступностью.
+            </p>
+            <ul class="sheet-points">
+              <li>Авторский дизайн без шаблонных тяжеловесов</li>
+              <li>Автономные CMS-панели для управления контентом</li>
+              <li>Аналитика, формы и моментальные заявки в Telegram</li>
+            </ul>
+          </article>
+
+          <article class="pinned-sheet">
+            <span class="card-pin pin-tl" aria-hidden="true"></span>
+            <span class="card-pin pin-tr" aria-hidden="true"></span>
+            <div class="sheet-top">
+              <span class="sheet-num">03</span>
+              <span class="sheet-tag">AUTOMATION</span>
+            </div>
+            <h3 class="sheet-title">Автоматизация &amp; Парсинг</h3>
+            <p class="sheet-desc">
+              Снимаю рутину с команды: фоновый сбор данных, мониторинг цен конкурентов, десктоп-утилиты и автоматическая синхронизация отчётов.
+            </p>
+            <ul class="sheet-points">
+              <li>Парсинг закрытых каталогов и API на Python / Playwright</li>
+              <li>Портативные утилиты Win32 / Linux под рабочие процессы</li>
+              <li>Telegram-алерты и фоновые воркеры по расписанию</li>
+            </ul>
+          </article>
+
+          <article class="pinned-sheet">
+            <span class="card-pin pin-tl" aria-hidden="true"></span>
+            <span class="card-pin pin-tr" aria-hidden="true"></span>
+            <div class="sheet-top">
+              <span class="sheet-num">04</span>
+              <span class="sheet-tag">BACKEND &amp; OPS</span>
+            </div>
+            <h3 class="sheet-title">Бэкенд, Базы данных &amp; DevOps</h3>
+            <p class="sheet-desc">
+              Надёжный фундамент под нагрузкой: проектирование PostgreSQL в 3НФ, чистые REST API, очереди задач и отказоустойчивый запуск на сервере.
+            </p>
+            <ul class="sheet-points">
+              <li>PL/pgSQL процедуры, триггеры и оптимизация запросов</li>
+              <li>Docker, Nginx reverse proxy, SSL и CI/CD</li>
+              <li>Автоматические бэкапы и мониторинг аптайма</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. STACK & WORKFLOW ==================== -->
+    <section class="editorial-section stack-section" id="stack">
+      <div class="section-container">
+        <div class="editorial-header">
+          <div>
+            <span class="editorial-index-tag">// ИНСТРУМЕНТЫ</span>
+            <h2 class="editorial-title">Технологический стек</h2>
+          </div>
+          <p class="editorial-lead">
+            Выбираю технологии под конкретную задачу бизнеса — от zero-dependency статики до высоконагруженных микросервисов.
+          </p>
+        </div>
+
+        <div class="stack-matrix">
+          <div class="stack-row">
+            <div class="stack-cat">Frontend &amp; 3D</div>
+            <div class="stack-list">Next.js 14 · React 19 · TypeScript · Vue 3 · Three.js · Tailwind CSS 4 · Framer Motion · Vite</div>
+          </div>
+          <div class="stack-row">
+            <div class="stack-cat">Backend &amp; API</div>
+            <div class="stack-list">Python 3.12 · FastAPI · Node.js · NestJS · Golang · REST &amp; Webhooks · LibreOffice CLI</div>
+          </div>
+          <div class="stack-row">
+            <div class="stack-cat">Telegram</div>
+            <div class="stack-list">Telegram Mini Apps (TMA) · aiogram 3.x · Telegram Bot API · Telegraf · ЮKassa API</div>
+          </div>
+          <div class="stack-row">
+            <div class="stack-cat">Базы &amp; Очереди</div>
+            <div class="stack-list">PostgreSQL · Prisma ORM · PL/pgSQL · Redis · BullMQ · SQLite</div>
+          </div>
+          <div class="stack-row">
+            <div class="stack-cat">DevOps &amp; Софт</div>
+            <div class="stack-list">Docker · Linux (Ubuntu / Arch) · Nginx · SSL · GitHub Actions · Playwright · Win32 API</div>
+          </div>
+        </div>
+
+        <!-- 4-Step Process Strip -->
+        <div class="workflow-strip" id="workflow">
+          <div class="workflow-step">
+            <span class="wf-num">01</span>
+            <h3>Анализ и ТЗ</h3>
+            <p>Фиксируем задачу, сроки и смету без лишнего оверинжиниринга.</p>
+          </div>
+          <div class="workflow-step">
+            <span class="wf-num">02</span>
+            <h3>Прототип / MVP</h3>
+            <p>Быстро собираю рабочий каркас, чтобы проверить логику в деле.</p>
+          </div>
+          <div class="workflow-step">
+            <span class="wf-num">03</span>
+            <h3>Разработка</h3>
+            <p>Пишу чистый код, поднимаю БД, подключаю оплату и тестирую на мобильных.</p>
+          </div>
+          <div class="workflow-step">
+            <span class="wf-num">04</span>
+            <h3>Релиз и передача</h3>
+            <p>Деплой на сервер, домен, SSL, исходники и понятная инструкция.</p>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- ==================== 6. CONTACT STUDIO PASS ==================== -->
+    <section class="contact-stage" id="contact">
+      <div class="section-container">
+        <div class="contact-ticket">
+          <span class="card-pin pin-tl" aria-hidden="true"></span>
+          <span class="card-pin pin-tr" aria-hidden="true"></span>
+          <span class="card-pin pin-bl" aria-hidden="true"></span>
+          <span class="card-pin pin-br" aria-hidden="true"></span>
+
+          <div class="ticket-main">
+            <span class="ticket-kicker">// ОБСУДИТЬ ПРОЕКТ</span>
+            <h2 class="ticket-title">Нужен сильный продукт,<br>сайт или автоматизация?</h2>
+            <p class="ticket-sub">
+              Напишите в Telegram — разберём задачу, предложу архитектуру и назову понятные сроки и бюджет.
+            </p>
+            <div class="ticket-actions">
+              <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer" class="ticket-btn ticket-btn-primary">
+                <span>Написать в Telegram @Nuar010</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+              <a href="https://github.com/urasokolik" target="_blank" rel="noopener noreferrer" class="ticket-btn ticket-btn-secondary">
+                <span>GitHub / urasokolik</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="ticket-stub">
+            <div class="stub-row">
+              <span class="stub-label">РАЗРАБОТЧИК</span>
+              <span class="stub-val">ЮРИЙ СОКОЛОВ (NUAR)</span>
+            </div>
+            <div class="stub-row">
+              <span class="stub-label">ЛОКАЦИЯ</span>
+              <span class="stub-val">БРАТСК · УДАЛЁННО</span>
+            </div>
+            <div class="stub-row">
+              <span class="stub-label">МЕСТНОЕ ВРЕМЯ</span>
+              <span class="stub-val" id="local-clock">UTC+8</span>
+            </div>
+            <div class="stub-row">
+              <span class="stub-label">СТАТУС</span>
+              <span class="stub-val stub-open">● ОТКРЫТ К ЗАКАЗАМ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="studio-footer">
+        <div class="section-container footer-inner">
+          <span>NUAR.DEV · © 2026 Юрий Соколов</span>
+          <div class="footer-links">
+            <a href="#projects">Кейсы</a>
+            <a href="#services">Услуги</a>
+            <a href="https://github.com/urasokolik" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer">Telegram</a>
+            <a href="#top">Наверх ↑</a>
+          </div>
+        </div>
+      </footer>
+    </section>
+
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-left">
-        <span class="logo-text">nuar<span class="logo-ext">.dev</span></span>
-        <span>© 2026 Юрий Соколов. Все права защищены.</span>
+  <!-- Full-Screen Lightbox Modal for Case Screenshots -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр проекта">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <span class="lightbox-title" id="lightbox-title">Проект</span>
+        <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Закрыть">✕</button>
       </div>
-      <div class="footer-links">
-        <a href="#projects" class="footer-link">Проекты</a>
-        <a href="https://github.com/urasokolik" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
-        <a href="https://t.me/Nuar010" target="_blank" rel="noopener noreferrer" class="footer-link">Telegram</a>
-        <a href="#top" class="footer-link">Наверх ↑</a>
+      <div class="lightbox-media">
+        <img src="" alt="" id="lightbox-img">
       </div>
     </div>
-  </footer>
+  </div>
 
   <script src="script.js"></script>
 </body>
