@@ -377,7 +377,7 @@ function initCaseShowcase() {
           els.specCard.classList.remove('is-switching');
         });
       });
-    }, 350);
+    }, 320);
   }
 
   function setFilter(filterKey, animate = true) {

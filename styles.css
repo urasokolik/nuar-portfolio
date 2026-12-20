@@ -746,11 +746,12 @@ button {
 .cases-stage {
   position: relative;
   min-height: 100svh;
-  padding: 92px clamp(18px, 3vw, 44px) 56px;
+  padding: 108px clamp(18px, 3vw, 44px) 56px;
   background: linear-gradient(180deg, #094596 0%, #2464B5 38%, #79A7DA 74%, #ECF2F9 100%);
   display: flex;
   flex-direction: column;
   justify-content: center;
+  scroll-margin-top: 0px;
 }
 
 .cases-container {
@@ -911,6 +912,7 @@ button {
 }
 
 .macbook-lid {
+  position: relative;
   background: linear-gradient(145deg, #272B33 0%, #111318 100%);
   border-radius: 20px 20px 6px 6px;
   padding: 13px 13px 16px;
@@ -920,21 +922,35 @@ button {
   transform-origin: bottom center;
   will-change: transform, filter;
   transition:
-    transform 0.52s cubic-bezier(0.22, 1.08, 0.36, 1),
-    filter 0.42s ease,
-    box-shadow 0.42s ease;
+    transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.38s ease,
+    box-shadow 0.38s ease;
+}
+
+.macbook-lid::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 20px 20px 6px 6px;
+  background: linear-gradient(180deg, #3A414E 0%, #1D222B 55%, #11141A 100%);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 8;
+  transition: opacity 0.24s ease;
 }
 
 .macbook-rig.is-closing .macbook-lid {
-  transform: rotateX(-86deg) scaleX(0.985);
-  filter: brightness(0.32);
+  transform: rotateX(76deg) scaleY(0.08) scaleX(0.99);
   box-shadow:
-    inset 0 2px 0 rgba(255, 255, 255, 0.28),
-    0 8px 18px rgba(7, 34, 80, 0.28);
+    inset 0 2px 0 rgba(255, 255, 255, 0.35),
+    0 6px 14px rgba(7, 34, 80, 0.26);
   transition:
-    transform 0.34s cubic-bezier(0.55, 0.05, 0.68, 0.2),
-    filter 0.3s ease,
-    box-shadow 0.3s ease;
+    transform 0.3s cubic-bezier(0.55, 0.05, 0.68, 0.2),
+    box-shadow 0.28s ease;
+}
+
+.macbook-rig.is-closing .macbook-lid::after {
+  opacity: 1;
 }
 
 .macbook-rig.is-closing .macbook-shadow {
