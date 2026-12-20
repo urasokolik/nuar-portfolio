@@ -367,17 +367,21 @@ function initCaseShowcase() {
     els.macbookRig.classList.add('is-closing');
     els.macbookRig.style.transform = '';
 
-    // Wait for the MacBook lid to fold shut, swap content while closed, then smoothly open
+    // Preload next screenshot while lid is smoothly closing
+    const preloader = new Image();
+    preloader.src = proj.image;
+
+    // Wait for silky smooth lid close (580ms) + brief beat, swap content, then smoothly open (780ms)
     switchTimer = setTimeout(() => {
       applyCaseData(proj);
-      requestAnimationFrame(() => {
+      setTimeout(() => {
         requestAnimationFrame(() => {
           els.macbookRig.classList.remove('is-closing');
           els.copyBlock.classList.remove('is-switching');
           els.specCard.classList.remove('is-switching');
         });
-      });
-    }, 320);
+      }, 85);
+    }, 600);
   }
 
   function setFilter(filterKey, animate = true) {
